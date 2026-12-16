@@ -1,0 +1,17 @@
+{
+  "name": "react-material-shapes",
+  "version": "1.0.0",
+  "description": "Material 3 expressive importable shapes for React",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "license": "MIT"
+}
